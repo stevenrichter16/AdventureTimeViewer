@@ -1,0 +1,905 @@
+/* App.css - Complete styling with season sections */
+
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+}
+
+/* Layout Components */
+.app-container {
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #EBF8FF, #E6FFFA);
+}
+
+.header {
+  background: linear-gradient(to right, #F6D327, #3B82F6);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 24px 16px;
+}
+
+.header h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: white;
+  text-align: center;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  margin-bottom: 8px;
+}
+
+.header p {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.1rem;
+}
+
+.main-content {
+  padding-bottom: 48px;
+  min-height: calc(100vh - 200px);
+}
+
+.footer {
+  background-color: #1F2937;
+  color: white;
+  padding: 24px 16px;
+  text-align: center;
+  margin-top: 48px;
+}
+
+.footer p {
+  font-size: 0.875rem;
+}
+
+/* Container */
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 32px 16px;
+}
+
+.container-small {
+  max-width: 896px;
+  margin: 0 auto;
+  padding: 32px 16px;
+}
+
+/* HomePage Styles */
+.page-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 48px;
+  color: #1F2937;
+}
+
+/* Season Section Styles */
+.season-section {
+  margin-bottom: 48px;
+}
+
+.season-header {
+  font-size: 1.75rem;
+  font-weight: bold;
+  color: #1F2937;
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+  border-bottom: 3px solid #F6D327;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.episode-count {
+  font-size: 1rem;
+  font-weight: normal;
+  color: #6B7280;
+  background: #F3F4F6;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+/* Episode Grid */
+.episode-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 24px;
+  padding: 0;
+  margin-bottom: 16px;
+}
+
+/* Episode Card */
+.episode-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  transform: translateY(0);
+}
+
+.episode-card:hover {
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+  transform: translateY(-4px);
+}
+
+.episode-card-header {
+  background: linear-gradient(to right, #F6D327, #FB923C);
+  padding: 12px;
+  text-align: center;
+}
+
+.episode-code {
+  font-weight: bold;
+  color: white;
+  font-size: 1.125rem;
+  letter-spacing: 0.5px;
+}
+
+.episode-card-body {
+  padding: 16px;
+}
+
+.episode-title {
+  font-weight: 600;
+  color: #1F2937;
+  text-align: center;
+  line-height: 1.4;
+  font-size: 0.95rem;
+}
+
+/* Episode Detail Page */
+.back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #3B82F6;
+  text-decoration: none;
+  margin-bottom: 24px;
+  font-weight: 500;
+  transition: color 0.2s;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.back-button:hover {
+  color: #2563EB;
+}
+
+.detail-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.detail-header {
+  margin-bottom: 16px;
+}
+
+.detail-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #1F2937;
+  margin-bottom: 12px;
+}
+
+.episode-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  background-color: #DBEAFE;
+  color: #1E40AF;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+/* Metadata Grid */
+.metadata-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.metadata-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  color: #4B5563;
+}
+
+.metadata-item svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.metadata-content p:first-child {
+  font-size: 0.75rem;
+  color: #6B7280;
+}
+
+.metadata-content p:last-child {
+  font-weight: 500;
+  color: #1F2937;
+}
+
+/* Content Sections */
+.section-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1F2937;
+  margin-bottom: 12px;
+}
+
+.section-text {
+  color: #4B5563;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+/* Character and Location Tags */
+.tag-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.character-tag {
+  padding: 4px 12px;
+  background-color: #DBEAFE;
+  color: #1E40AF;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+}
+
+.character-tag-minor {
+  background-color: #F3F4F6;
+  color: #4B5563;
+}
+
+.location-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 12px;
+  background-color: #D1FAE5;
+  color: #065F46;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+}
+
+.location-tag svg {
+  width: 12px;
+  height: 12px;
+}
+
+/* Transcript Section */
+.transcript-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1F2937;
+  cursor: pointer;
+  transition: color 0.2s;
+  padding: 0;
+  margin-bottom: 12px;
+}
+
+.transcript-toggle:hover {
+  color: #3B82F6;
+}
+
+.transcript-toggle span {
+  font-size: 0.875rem;
+  color: #6B7280;
+  font-weight: normal;
+}
+
+.transcript-content {
+  background-color: #F9FAFB;
+  padding: 16px;
+  border-radius: 8px;
+  max-height: 400px;
+  overflow-y: auto;
+  margin-top: 16px;
+}
+
+.transcript-text {
+  font-size: 0.875rem;
+  color: #4B5563;
+  font-family: monospace;
+  white-space: pre-wrap;
+  line-height: 1.5;
+}
+
+/* Loading Spinner */
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+}
+
+.spinner {
+  width: 48px;
+  height: 48px;
+  border: 4px solid #E5E7EB;
+  border-top-color: #3B82F6;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 16px;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.loading-text {
+  color: #4B5563;
+  font-size: 1.125rem;
+}
+
+/* Error Message */
+.error-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  padding: 0 16px;
+}
+
+.error-box {
+  background-color: #FEF2F2;
+  border: 2px solid #FECACA;
+  border-radius: 8px;
+  padding: 24px;
+  max-width: 400px;
+  width: 100%;
+}
+
+.error-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.error-header svg {
+  width: 32px;
+  height: 32px;
+  color: #DC2626;
+  flex-shrink: 0;
+}
+
+.error-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #991B1B;
+}
+
+.error-message {
+  color: #B91C1C;
+  margin-bottom: 16px;
+}
+
+.retry-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background-color: #DC2626;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  font-size: 1rem;
+}
+
+.retry-button:hover {
+  background-color: #B91C1C;
+}
+
+.retry-button svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* Season Navigation (optional) */
+.season-nav {
+  position: sticky;
+  top: 0;
+  background: white;
+  padding: 16px;
+  margin-bottom: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  z-index: 10;
+}
+
+.season-nav-button {
+  padding: 8px 16px;
+  background: #F3F4F6;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: 500;
+  color: #4B5563;
+}
+
+.season-nav-button:hover {
+  background: #F6D327;
+  color: white;
+}
+
+.season-nav-button.active {
+  background: #3B82F6;
+  color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .header h1 {
+    font-size: 1.5rem;
+  }
+  
+  .page-title {
+    font-size: 2rem;
+  }
+  
+  .season-header {
+    font-size: 1.5rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .episode-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 16px;
+  }
+  
+  .detail-title {
+    font-size: 1.5rem;
+  }
+  
+  .metadata-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Episode Info Footer */
+.episode-info-footer {
+  margin-top: 32px;
+  text-align: center;
+  font-size: 0.875rem;
+  color: #6B7280;
+}
+
+.episode-info-footer p {
+  margin: 4px 0;
+}
+
+/* Empty Season Message */
+.empty-season {
+  text-align: center;
+  padding: 40px;
+  color: #6B7280;
+  font-style: italic;
+}
+
+.character-tag {
+  padding: 4px 12px;
+  background-color: #DBEAFE;
+  color: #1E40AF;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s ease;
+}
+
+.character-tag:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.character-tag.character-tag-minor {
+  background-color: #F3F4F6;
+  color: #4B5563;
+}
+
+.character-with-image {
+  padding-left: 6px !important;
+}
+
+.character-thumbnail {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  border-radius: 50%;
+  background: white;
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  transition: transform 0.2s ease;
+}
+
+/* Character Avatar */
+.character-avatar {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 8px;
+  transition: transform 0.2s ease;
+}
+
+.character-avatar:hover {
+  transform: scale(1.05);
+}
+
+.character-avatar-img {
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  background: white;
+}
+
+.character-avatar-placeholder {
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.character-avatar-name {
+  font-weight: 500;
+  color: #374151;
+  text-align: center;
+}
+
+/* Character Card */
+.character-card {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  min-width: 150px;
+}
+
+.character-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.character-card-image {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 12px;
+  background: white;
+  border: 3px solid #F3F4F6;
+}
+
+.character-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.character-card-placeholder {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #F6D327 0%, #FB923C 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.character-card-content {
+  width: 100%;
+}
+
+.character-card-name {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1F2937;
+  margin-bottom: 4px;
+}
+
+.character-card-description {
+  font-size: 0.75rem;
+  color: #6B7280;
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+.character-card-episodes {
+  display: inline-block;
+  padding: 2px 8px;
+  background: #F3F4F6;
+  color: #6B7280;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+/* Character Profile */
+.character-profile {
+  display: flex;
+  gap: 24px;
+  padding: 24px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  align-items: center;
+}
+
+.character-profile-image {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: white;
+  border: 4px solid #F3F4F6;
+}
+
+.character-profile-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.character-profile-placeholder {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #3B82F6 0%, #8B5CF6 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.character-profile-info {
+  flex: 1;
+}
+
+.character-profile-name {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #1F2937;
+  margin-bottom: 8px;
+}
+
+.character-profile-description {
+  color: #6B7280;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.character-profile-stats {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 8px 0;
+  border-top: 1px solid #E5E7EB;
+}
+
+.stat-label {
+  font-size: 0.875rem;
+  color: #6B7280;
+  font-weight: 500;
+}
+
+.stat-value {
+  font-size: 1.125rem;
+  color: #1F2937;
+  font-weight: bold;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .character-profile {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .character-card {
+    min-width: 120px;
+  }
+  
+  .character-card-image {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+/* Add these styles to your App.css for the Character Page */
+
+/* Clickable Character Indicators */
+.clickable-character {
+  cursor: pointer !important;
+  transition: all 0.2s ease;
+}
+
+.clickable-character:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.character-tag:hover {
+  background-color: #93C5FD;
+}
+
+.character-tag-minor:hover {
+  background-color: #E5E7EB;
+}
+
+/* Character Page Styles */
+.character-page-header {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 32px;
+}
+
+.character-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.stat-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.stat-number {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #3B82F6;
+  margin-bottom: 8px;
+}
+
+.stat-label {
+  font-size: 0.875rem;
+  color: #6B7280;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.character-episodes-section {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.section-header {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #1F2937;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #F3F4F6;
+}
+
+.episode-category {
+  margin-bottom: 32px;
+}
+
+.category-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #4B5563;
+  margin-bottom: 16px;
+  padding-left: 8px;
+  border-left: 4px solid #F6D327;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 48px;
+  color: #6B7280;
+}
+
+/* Make character avatars in metadata clickable */
+.metadata-item .character-avatar {
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.metadata-item .character-avatar:hover {
+  transform: scale(1.1);
+}
+
+/* Visual feedback for clickable characters */
+.character-tag[onclick],
+.character-avatar[onclick],
+.character-card[onclick] {
+  position: relative;
+  cursor: pointer;
+}
+
+.character-tag[onclick]::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: rgba(59, 130, 246, 0.1);
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.character-tag[onclick]:hover::after {
+  opacity: 1;
+}
+
+/* Character page responsive */
+@media (max-width: 768px) {
+  .character-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .section-header {
+    font-size: 1.25rem;
+  }
+  
+  .stat-number {
+    font-size: 1.5rem;
+  }
+}
